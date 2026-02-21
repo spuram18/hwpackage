@@ -1,0 +1,13 @@
+Package: hwpackage
+Title: This is my homework 5 package
+Version: 0.0.0.9000
+Authors@R: 
+    person("Snigdha", "Puram", , "sp2774@gsbs.rutgers.edu", role = c("aut", "cre"))
+Description: What the package does (one paragraph).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
